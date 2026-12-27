@@ -23,6 +23,10 @@
   flex: 1;
 }
 
+.resume-showcase-left > div {
+  min-width: 0;
+}
+
 .resume-doc-icon {
   width: 48px;
   height: 48px;

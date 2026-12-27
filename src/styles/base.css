@@ -195,6 +195,7 @@ body {
   -moz-osx-font-smoothing: grayscale;
   min-height: 100vh;
   width: 100%;
+  overflow-x: clip;
   transition: background-color 0.25s ease, color 0.25s ease;
 }
 
@@ -291,6 +292,8 @@ body {
   flex-direction: column;
   min-height: 100vh;
   width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
 }
 
 /* Layout Containers & Editorial Section Headers */
@@ -299,6 +302,7 @@ body {
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 24px;
+  min-width: 0;
 }
 
 .section {

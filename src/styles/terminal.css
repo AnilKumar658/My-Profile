@@ -10,6 +10,8 @@
   overflow: hidden;
   box-shadow: var(--shadow-md);
   width: 100%;
+  max-width: 100%;
+  min-width: 0;
 }
 
 .terminal-header {
@@ -20,6 +22,8 @@
   padding: 10px 14px;
   background: var(--code-header);
   border-bottom: 1px solid var(--code-border);
+  min-width: 0;
+  max-width: 100%;
 }
 
 .terminal-controls {
@@ -103,13 +107,15 @@
   font-size: 0.76rem;
   line-height: 1.62;
   min-height: 210px;
+  max-width: 100%;
   overflow-x: auto;
 }
 
 .terminal-line {
   display: flex;
-  gap: 14px;
+  gap: 12px;
   align-items: flex-start;
+  min-width: 0;
   white-space: pre-wrap;
 }
 
@@ -119,10 +125,12 @@
   min-width: 18px;
   text-align: right;
   font-size: 0.74rem;
+  flex-shrink: 0;
 }
 
 .line-content {
   color: var(--code-text);
+  min-width: 0;
   overflow-wrap: anywhere;
 }
 
