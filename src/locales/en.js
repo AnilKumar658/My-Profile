@@ -1,5 +1,4 @@
 export default {
-  // Navigation
   nav: {
     about: "About",
     skills: "Skills",
@@ -7,163 +6,188 @@ export default {
     resume: "Resume",
     experience: "Experience",
     education: "Education",
-    certifications: "Certifications",
+    certifications: "Certification",
     contact: "Contact",
-    hireMe: "Hire Me"
+    hireMe: "Get in touch"
   },
 
-  // Hero Section
   hero: {
-    status: "Available for High-Impact Roles & Projects",
-    headlineStart: "Engineering",
-    headlineGradient: "Intelligent Systems",
-    headlineEnd: "from Data Pipelines to Production AI.",
-    tagline: "Hi, I'm Anil Kumar Garlapati. I bridge complex deep learning research, scalable cloud data engineering in Azure, and high-performance full-stack web applications.",
-    exploreWork: "Explore Featured Work",
+    status: "SAP Certified – Joule Studio Developer",
+    headlineStart: "Building",
+    headlineGradient: "full-stack & agentic AI",
+    headlineEnd: "software for real workflows.",
+    tagline:
+      "I'm Anil Kumar Garlapati — a Full-Stack Software Engineer and AI Agent Developer working with React, TypeScript, Node.js, Python, PostgreSQL, and SAP Joule Studio.",
+    exploreWork: "Selected work",
     resumeCv: "Resume / CV",
-    getInTouch: "Get In Touch",
-    githubRepos: "GitHub (12+)",
+    getInTouch: "Contact",
+    githubRepos: "GitHub",
     stats: {
       experience: "Experience",
       cgpa: "B.Tech CGPA",
-      repos: "Public Repos",
-      certifications: "Certifications"
+      repos: "SAP Cert",
+      certifications: "Core Projects"
     }
   },
 
-  // About Section
   about: {
-    eyebrow: "Core Expertise",
-    title: "Architecting Across the Stack",
-    desc: "From raw telemetry and multi-decadal meteorological data to neural networks and interactive web platforms, I deliver robust end-to-end solutions."
+    eyebrow: "01 / About",
+    title: "Background & approach",
+    lead1:
+      "I'm a Full-Stack Software Engineer and B.Tech CSE graduate (VBIT, 2025) who enjoys turning messy operational processes into dependable web software and automated workflows.",
+    lead2:
+      "Most recently at Instaresz Business Services, I worked across the Jusbook platform—shipping role-based dashboards, a drag-and-drop workflow builder, calendar sync, payments, and Tara AI agentic features. I'm now SAP Certified – Joule Studio Developer (C_JSD), focused on enterprise AI and agent development.",
+    p1Title: "Product-minded engineering",
+    p1Desc: "Clean schemas, predictable APIs, and interfaces designed for real operators and end users.",
+    p2Title: "Practical AI integration",
+    p2Desc: "Agents and automation grounded in calendars, business rules, and auditable workflows.",
+    facts: {
+      heading: "At a glance",
+      focus: "Focus",
+      focusVal: "Full-Stack Web & AI Agents",
+      role: "Recent role",
+      roleVal: "Associate SWE, Instaresz",
+      certified: "Certified",
+      location: "Location",
+      locationVal: "Hyderabad, India (IST)",
+      email: "Email",
+      availability: "Status",
+      availabilityVal: "Open to opportunities"
+    }
   },
 
-  // Skills Section
+  deliverables: {
+    eyebrow: "02 / What I Deliver",
+    title: "How I can help your team",
+    desc:
+      "Concrete engineering deliverables I can take from idea to production — whether joining your team full-time or shipping a scoped project.",
+    cta: "Start a conversation"
+  },
+
   skills: {
-    eyebrow: "Technical Mastery",
-    title: "Skills & Technologies",
-    desc: "A comprehensive toolkit honed across production projects, academic research, and cloud implementations.",
-    allDisciplines: "All Disciplines"
+    eyebrow: "03 / Technical Stack",
+    title: "Skills & technologies",
+    desc:
+      "Tools and frameworks used across full-stack production work, agentic AI development, data pipelines, and applied ML.",
+    allDisciplines: "All"
   },
 
-  // Projects Section
   projects: {
-    eyebrow: "Selected Portfolio",
-    title: "Featured Projects",
-    desc: "Real-world systems demonstrating full-stack AI development, deep learning computer vision, Azure data engineering, and data analytics.",
-    allProjects: "All Projects",
-    fullstack: "Full-Stack & Mobile",
-    aiMl: "AI & Deep Learning",
-    dataEng: "Data & Cloud Pipelines",
-    deepDiveBtn: "Architecture Deep Dive",
+    eyebrow: "04 / Selected Work",
+    title: "Projects",
+    desc:
+      "Focused projects covering production AI scheduling, medical computer vision, and NLP text classification.",
+    allProjects: "All",
+    fullstack: "Full-Stack & AI",
+    aiMl: "AI & ML",
+    dataEng: "Data",
+    deepDiveBtn: "Case study",
     githubBtn: "GitHub"
   },
 
-  // Architecture Section
   architecture: {
-    eyebrow: "Engineering Methodology",
-    title: "System Architecture Blueprint",
-    desc: "How I architect end-to-end intelligent applications: from raw cloud ingestion and distributed caching to statistical modeling and interactive interfaces.",
-    prevStage: "Previous Stage",
-    nextStage: "Next Stage",
-    techsInvolved: "Technologies Involved:"
+    eyebrow: "05 / System Design",
+    title: "Inside the Jusbook & Tara AI architecture",
+    desc:
+      "How the scheduling platform connects multi-calendar sync, tenant-isolated workflows, auth/payments, and agentic daily planning.",
+    prevStage: "Previous",
+    nextStage: "Next stage",
+    techsInvolved: "Stack"
   },
 
-  // Resume Showcase Bar
   resumeShowcase: {
-    cvBadge: "CURRICULUM VITAE",
-    title: "Official Resume & Experience Record",
-    subtitle: "Software Engineer @ Instaresz • VBIT B.Tech CSE (9.12 CGPA) • Deep Learning & Azure Data Engineering",
-    previewBtn: "Preview Resume",
-    downloadBtn: "Download (.PDF)",
-    shareBtn: "Share Link",
-    copiedToast: "Link Copied!",
-    driveView: "Drive View"
+    cvBadge: "RESUME",
+    title: "Curriculum Vitae",
+    subtitle:
+      "Full-Stack Software Engineer • AI Agent Developer • SAP Certified – Joule Studio Developer (Dec 2026)",
+    previewBtn: "Preview",
+    downloadBtn: "Download PDF",
+    shareBtn: "Copy link",
+    copiedToast: "Copied",
+    driveView: "Open in Drive"
   },
 
-  // Experience Section
   experience: {
-    eyebrow: "Career & Roles",
-    title: "Work Experience",
-    desc: "1.5+ years of engineering experience delivering production web & mobile platforms, data engineering pipelines, and cloud AI solutions."
+    eyebrow: "06 / Experience",
+    title: "Work experience",
+    desc:
+      "Production software engineering at Instaresz Business Services, student collaboration at coding.Studio(), and data science internship experience."
   },
 
-  // Education Section
   education: {
-    eyebrow: "Academic Background",
-    title: "Education Details",
-    desc: "Formal foundations in Computer Science & Engineering with distinction and academic excellence."
+    eyebrow: "07 / Education",
+    title: "Academic background",
+    desc:
+      "B.Tech in Computer Science and Engineering from Vignana Bharathi Institute of Technology, Hyderabad."
   },
 
-  // Certifications Section
   certifications: {
-    eyebrow: "Credentials",
-    title: "Professional Certifications",
-    desc: "Industry-recognized credentials in Artificial Intelligence, Full-Stack .NET, AWS Data Engineering, and Zero Trust security.",
-    verifyLink: "Verify Credential"
+    eyebrow: "08 / Certification",
+    title: "Verified credential",
+    desc:
+      "Official SAP certification for designing and configuring enterprise AI agents in SAP Joule Studio.",
+    verifyLink: "Verify on Credly"
   },
 
-  // Achievements Section
   achievements: {
-    eyebrow: "Accolades",
-    title: "Key Achievements",
-    desc: "National competitive coding rankings, algorithmic performance badges, and industry recognitions."
+    eyebrow: "Recognition",
+    title: "Achievements",
+    desc: ""
   },
 
-  // Contact Section
   contact: {
-    eyebrow: "Let's Collaborate",
-    title: "Get In Touch",
-    desc: "Whether you have an upcoming software project, AI engineering role, or data pipeline challenge, I'm ready to connect.",
-    statusAvailable: "Available for full-time software, AI & data engineering opportunities worldwide.",
-    emailLabel: "DIRECT EMAIL",
-    phoneLabel: "PHONE / WHATSAPP",
-    linkedinLabel: "LINKEDIN NETWORK",
-    githubLabel: "GITHUB REPOSITORIES",
+    eyebrow: "09 / Contact",
+    title: "Get in touch",
+    desc:
+      "Open to full-stack software engineering, agentic AI, and SAP Joule Studio opportunities.",
+    statusAvailable: "Open to Software Engineer & AI Agent Developer roles.",
+    emailLabel: "EMAIL",
+    phoneLabel: "PHONE",
+    linkedinLabel: "LINKEDIN",
+    githubLabel: "GITHUB",
     copyBtn: "Copy",
-    copiedText: "Copied!",
-    formTitle: "Send a Direct Message",
-    nameLabel: "Your Name",
-    namePlaceholder: "e.g. John Doe",
-    emailInputLabel: "Your Email Address",
-    emailInputPlaceholder: "e.g. john@company.com",
+    copiedText: "Copied",
+    formTitle: "Send a message",
+    nameLabel: "Name",
+    namePlaceholder: "Your name",
+    emailInputLabel: "Email",
+    emailInputPlaceholder: "you@company.com",
     subjectLabel: "Subject",
-    subjectPlaceholder: "Project Collaboration / Job Opportunity",
+    subjectPlaceholder: "Role / project inquiry",
     messageLabel: "Message",
-    messagePlaceholder: "Tell me about your project, team, or opportunity...",
-    sendingBtn: "Sending Message...",
-    submitBtn: "Send Message",
-    successToast: "Thank you! Your message has been received. I will reply shortly."
+    messagePlaceholder: "Share a brief note about the role or project...",
+    sendingBtn: "Opening email client...",
+    submitBtn: "Send via email",
+    successToast: "Opening your email client. You can also write directly to anilkumarreddy.garlapati@gmail.com."
   },
 
-  // Footer
   footer: {
-    tagline: "Software Engineer with 1.5+ years of production experience in scalable full-stack web and mobile apps, data engineering pipelines, and cloud AI/ML solutions.",
+    tagline:
+      "Full-Stack Software Engineer • AI Agent Developer • SAP Certified – Joule Studio Developer.",
     rights: "All rights reserved."
   },
 
-  // Modals
   modals: {
     close: "Close",
     projectDeepDive: {
-      tabOverview: "Architecture & Overview",
-      tabFeatures: "Key Implementations",
-      tabStack: "Tech Stack & Metrics",
-      engineeringSummary: "Engineering Summary",
-      innovations: "Architectural Innovations & Highlights",
-      tooling: "Technologies & Production Tooling",
-      benchmarks: "Performance & Scale Benchmarks",
+      tabOverview: "Overview",
+      tabFeatures: "Key work",
+      tabStack: "Tech stack",
+      engineeringSummary: "Summary",
+      innovations: "Implementation highlights",
+      tooling: "Technologies used",
+      benchmarks: "Project metadata",
       viewOnGithub: "View on GitHub"
     },
     resumeModal: {
-      badge: "OFFICIAL RESUME",
+      badge: "RESUME",
       title: "Anil Kumar Garlapati — Resume",
-      subtitle: "Software Engineer • Full-Stack & Data Analyst",
-      tabLivePreview: "Live PDF Document Viewer",
-      tabHighlights: "Fast Overview & Highlights",
-      tabPdf: "Live PDF Document Viewer",
-      tabOverview: "Fast Overview & Highlights",
-      footerNote: "Updated with Instaresz Pvt. Ltd. experience, VBIT (9.12 CGPA), and certifications"
+      subtitle: "Full-Stack Software Engineer • AI Agent Developer • SAP C_JSD",
+      tabLivePreview: "PDF viewer",
+      tabHighlights: "Quick summary",
+      tabPdf: "PDF viewer",
+      tabOverview: "Quick summary",
+      footerNote: "Latest resume — Updated December 2026"
     }
   }
 };

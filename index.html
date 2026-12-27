@@ -2,28 +2,66 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/logo-mark.jpg" />
+    <link rel="manifest" href="/site.webmanifest" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    
+    <meta name="theme-color" content="#fafaf9" />
+
+    <!-- Prevent flash of wrong theme before React mounts -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('portfolio_theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = saved === 'light' || saved === 'dark' ? saved : (prefersDark ? 'dark' : 'light');
+          document.documentElement.setAttribute('data-theme', theme);
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', theme === 'dark' ? '#0a0a0b' : '#fafaf9');
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      })();
+    </script>
+
     <!-- SEO & Social Meta Tags -->
-    <title>AnilKumar Garlapati | Full-Stack AI Engineer & Data Architect</title>
-    <meta name="description" content="Portfolio of AnilKumar Garlapati - Full-Stack AI Engineer, Machine Learning Developer, and Data Engineering Specialist building production-grade intelligent systems." />
-    <meta name="keywords" content="AnilKumar Garlapati, AI Engineer, Machine Learning, Data Engineer, Full-Stack Developer, FastAPI, React, PyTorch, Azure Data Factory" />
-    <meta name="author" content="AnilKumar Garlapati" />
+    <title>Anil Kumar Garlapati — Full-Stack Software Engineer & AI Agent Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Anil Kumar Garlapati — Full-Stack Software Engineer, AI Agent Developer, and SAP Certified – Joule Studio Developer (C_JSD)."
+    />
+    <meta name="author" content="Anil Kumar Garlapati" />
 
-    <!-- Open Graph / LinkedIn / Facebook -->
+    <!-- Open Graph -->
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="AnilKumar Garlapati | Full-Stack AI Engineer & Data Architect" />
-    <meta property="og:description" content="Explore production AI systems, deep learning models, Azure data pipelines, and full-stack web applications by AnilKumar Garlapati." />
-    <meta property="og:image" content="https://avatars.githubusercontent.com/u/133884471?v=4" />
+    <meta property="og:site_name" content="Anil Kumar Garlapati" />
+    <meta property="og:title" content="Anil Kumar Garlapati — Full-Stack Software Engineer & AI Agent Developer" />
+    <meta
+      property="og:description"
+      content="SAP Certified – Joule Studio Developer building full-stack web platforms, workflow automation, and agentic AI solutions."
+    />
+    <meta property="og:image" content="/og-image.jpg" />
+    <meta property="og:image:alt" content="Anil Kumar Garlapati — Full-Stack Software Engineer & AI Agent Developer" />
 
-    <!-- Google Fonts: Outfit & Inter & JetBrains Mono -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Anil Kumar Garlapati — Full-Stack Software Engineer & AI Agent Developer" />
+    <meta
+      name="twitter:description"
+      content="SAP Certified – Joule Studio Developer building full-stack web platforms, workflow automation, and agentic AI solutions."
+    />
+    <meta name="twitter:image" content="/og-image.jpg" />
+
+    <!-- Google Fonts: Inter + Instrument Serif + JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
-    <!-- Google Translate Auto-Translation Engine (Free, 100+ Languages, Translates Entire DOM) -->
+    <!-- Google Translate Auto-Translation Engine -->
     <div id="google_translate_element" style="display:none;"></div>
     <script type="text/javascript">
       function googleTranslateElementInit() {
@@ -38,7 +76,11 @@
         }
       }
     </script>
-    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <script
+      defer
+      type="text/javascript"
+      src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"
+    ></script>
 
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>

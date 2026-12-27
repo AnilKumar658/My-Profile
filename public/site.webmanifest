@@ -1,0 +1,16 @@
+{
+  "name": "Anil Kumar Garlapati — Portfolio",
+  "short_name": "Anil Garlapati",
+  "description": "Full-Stack Software Engineer, AI Agent Developer, and SAP Certified – Joule Studio Developer (C_JSD).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fafaf9",
+  "theme_color": "#111110",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
