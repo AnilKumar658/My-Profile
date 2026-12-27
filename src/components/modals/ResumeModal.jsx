@@ -53,17 +53,18 @@ export const ResumeModal = ({ isOpen, onClose }) => {
             <button
               className="btn btn-secondary btn-sm"
               onClick={handleCopyLink}
-              title="Copy Google Drive documents link"
+              title="Copy resume link"
             >
               <Icon name={copied ? "check" : "copy"} size={14} />
               <span>{copied ? t("resumeShowcase.copiedToast", "Copied") : t("resumeShowcase.shareBtn", "Copy link")}</span>
             </button>
 
             <a
-              href={resumeData.localPdf}
-              download={resumeData.fileName}
+              href={resumeData.driveDownloadUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               className="btn btn-primary btn-sm"
-              title="Download Resume PDF"
+              title="Download latest resume PDF"
             >
               <Icon name="download" size={14} />
               <span>{t("resumeShowcase.downloadBtn", "Download PDF")}</span>
@@ -103,7 +104,7 @@ export const ResumeModal = ({ isOpen, onClose }) => {
         {resumeTab === "preview" ? (
           <div className="resume-preview-container">
             <iframe
-              src={resumeData.localPdf}
+              src={resumeData.drivePreviewUrl}
               title="Anil Kumar Garlapati Resume PDF"
               className="resume-iframe"
               loading="lazy"
@@ -155,8 +156,9 @@ export const ResumeModal = ({ isOpen, onClose }) => {
                 <p className="summary-card-sub">anilkumarreddy.garlapati@gmail.com</p>
                 <div style={{ display: "flex", gap: "8px", marginTop: "12px", flexWrap: "wrap" }}>
                   <a
-                    href={resumeData.localPdf}
-                    download={resumeData.fileName}
+                    href={resumeData.driveDownloadUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="btn btn-primary btn-sm"
                   >
                     <Icon name="download" size={14} />
@@ -183,8 +185,9 @@ export const ResumeModal = ({ isOpen, onClose }) => {
             <span>{t("modals.resumeModal.footerNote")}</span>
           </div>
           <a
-            href={resumeData.localPdf}
-            download={resumeData.fileName}
+            href={resumeData.driveDownloadUrl}
+            target="_blank"
+            rel="noopener noreferrer"
             className="btn btn-primary btn-sm"
           >
             <Icon name="download" size={14} />

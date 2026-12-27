@@ -105,8 +105,9 @@ export function MobileDrawer({ isOpen, onClose, onOpenResume }) {
                 <span>{t("resumeShowcase.previewBtn")}</span>
               </button>
               <a
-                href={resumeData.localPdf}
-                download={resumeData.fileName}
+                href={resumeData.driveDownloadUrl}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="btn btn-secondary"
                 style={{ width: "100%" }}
                 onClick={onClose}

@@ -43,11 +43,12 @@ export function ResumeBanner({ onOpenResume }) {
             </button>
 
             <a
-              href={resumeData.localPdf}
-              download={resumeData.fileName}
+              href={resumeData.driveDownloadUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               className="btn btn-secondary"
               id="download-resume-btn"
-              title="Download PDF directly to your device"
+              title="Download latest resume PDF"
             >
               <Icon name="download" size={15} />
               <span>{t("resumeShowcase.downloadBtn")}</span>
@@ -57,7 +58,7 @@ export function ResumeBanner({ onOpenResume }) {
               onClick={handleCopyResumeLink}
               className="btn btn-ghost"
               id="share-resume-btn"
-              title="Copy Google Drive documents link"
+              title="Copy resume link"
             >
               <Icon name={resumeCopied ? "check" : "copy"} size={15} />
               <span>{resumeCopied ? t("resumeShowcase.copiedToast") : t("resumeShowcase.shareBtn")}</span>
@@ -68,7 +69,7 @@ export function ResumeBanner({ onOpenResume }) {
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-ghost"
-              title="Open Anil_Documents folder in Google Drive"
+              title="Open resume in Google Drive"
             >
               <Icon name="external-link" size={15} />
               <span>{t("resumeShowcase.driveView")}</span>

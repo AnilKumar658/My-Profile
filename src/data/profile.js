@@ -21,8 +21,9 @@ export const personalInfo = {
 
 export const resumeData = {
   fileName: "AnilKumar_Garlapati_Resume.pdf",
-  localPdf: "/AnilKumar_Garlapati_Resume.pdf",
-  driveViewUrl: "https://drive.google.com/drive/folders/1PHHZ9l0wh0NhzLAp-cGE1CgPXKPChFSO",
+  driveViewUrl: "https://drive.google.com/file/d/11LC2UsbXggMcnU_TNFXHu5eIuNM7RL_v/view?usp=sharing",
+  drivePreviewUrl: "https://drive.google.com/file/d/11LC2UsbXggMcnU_TNFXHu5eIuNM7RL_v/preview",
+  driveDownloadUrl: "https://drive.google.com/uc?export=download&id=11LC2UsbXggMcnU_TNFXHu5eIuNM7RL_v",
   driveFolderUrl: "https://drive.google.com/drive/folders/1PHHZ9l0wh0NhzLAp-cGE1CgPXKPChFSO",
   updatedDate: "December 2026",
   fileSize: "Latest PDF",
